@@ -37,7 +37,9 @@ game with a new story, so you start over.
    ```
    adb install wristfield.apk
    ```
-7. Turn Wireless debugging off again. From now on you use **Check for update**, without a computer.
+7. Turn Wireless debugging off again. From now on you need no computer. New versions install by themselves while the watch
+   is on its charger and nobody is playing (**Settings → Auto update**), as soon as Wristfield may install apps: allow that
+   when the first update asks for it. Or press **Check for update** yourself.
 
 **If `Check for update` can't get permission** (some watches have no screen for it), run this once while connected:
 ```
